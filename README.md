@@ -1,16 +1,92 @@
-# React + Vite
+# Mohamed Farag — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive personal portfolio website showcasing my skills, professional experience, and projects as a Backend / Full-Stack Developer.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio highlights my professional background, technical skills, and selected projects. It provides visitors with an easy way to explore my work and get in touch for professional opportunities.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive design for desktop, tablet, and mobile.
+- Dark Mode and Light Mode.
+- Smooth animations and transitions.
+- About Me section.
+- Technical Skills showcase.
+- Professional Experience.
+- Selected Projects.
+- Contact links and social profiles.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- React Icons
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/mohvmedfarag/My-Portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd my-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## Project Structure
+
+```text
+my-portfolio/
+├── public/
+├── src/
+│   ├── components/
+│   ├── context/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Contact
+
+**Mohamed Farag**
+
+- Email: m09farag@gmail.com
+- GitHub: [mohvmedfarag](https://github.com/mohvmedfarag)
+- LinkedIn: [Mohamed Farag](https://linkedin.com/in/mohamad-farag-4b10b9230/)
+
+---
+
+© 2026 Mohamed Farag. All Rights Reserved.
